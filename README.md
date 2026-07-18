@@ -1,6 +1,6 @@
-# CSNP — Core Security Network Platform
+# CSNP — Core Services Network Platform
 
-CSNP (Core Security Network Platform) is an enterprise platform engineering and distributed architecture laboratory focused on building governance-driven Internal Developer Platforms (IDP), Zero Trust security architectures, and cloud-native distributed runtime systems.
+CSNP (Core Services Network Platform) is an enterprise platform engineering and distributed architecture laboratory focused on building governance-driven Internal Developer Platforms (IDP), Zero Trust security architectures, and cloud-native distributed runtime systems.
 
 This repository provides an executive architecture overview of the CSNP platform, including platform capabilities, developer experience workflows, security models, and key architecture decisions.
 

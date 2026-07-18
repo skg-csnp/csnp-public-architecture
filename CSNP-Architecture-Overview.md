@@ -2,7 +2,7 @@
 
 ## Overview
 
-CSNP (Core Security Network Platform) is an enterprise platform engineering and distributed architecture laboratory designed to simulate real-world production environments across infrastructure, platform services, and domain applications.
+CSNP (Core Services Network Platform) is an enterprise platform engineering and distributed architecture laboratory designed to simulate real-world production environments across infrastructure, platform services, and domain applications.
 
 CSNP focuses on building governance-driven distributed systems that integrate security, developer experience, and cloud-native runtime architecture.
 
