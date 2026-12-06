@@ -2,82 +2,111 @@
 
 ## Overview
 
-CSNP provides Internal Developer Platform capabilities that enable engineering teams to safely build, deploy, and operate distributed services within standardized governance boundaries.
+CSNP defines platform capabilities that help application teams build, integrate, deploy, and operate domain services under consistent engineering and governance boundaries.
+
+The capability areas below describe architectural responsibilities and intended outcomes. They are not a claim that every feature is fully automated, available in every environment, or production-ready.
 
 ---
 
-## Identity & Access Governance
+## 1. Identity and Access Governance
 
-Provides centralized authentication, authorization, and trust boundary enforcement.
+CSNP separates platform-tool authentication from customer-facing application identity.
 
-Key capabilities:
+Capability responsibilities include:
 
-* Single sign-on and identity federation
-* Service-to-service authentication
-* Access governance and policy enforcement
-* Zero Trust access model
+- Single sign-on for platform control-plane tools
+- Application identity mapping across configured external identity providers
+- Canonical CSNP user identity references
+- Separation of human-user and machine-to-machine identity
+- Permission evaluation alongside service-local resource ownership and business rules
 
----
-
-## Continuous Delivery Platform
-
-Enables automated service build, test, and deployment pipelines.
-
-Key capabilities:
-
-* CI/CD pipeline orchestration
-* Artifact and container image governance
-* Environment promotion workflows
-* Release governance and traceability
+Platform-tool SSO and application identity are related but distinct responsibilities.
 
 ---
 
-## GitOps Deployment Governance
+## 2. Continuous Integration and Artifact Management
 
-Enforces declarative infrastructure and application deployment management.
+The CI capability provides repeatable validation and artifact creation.
 
-Key capabilities:
+Typical responsibilities include:
 
-* Git-based environment state management
-* Deployment approval and promotion control
-* Rollback and version tracking
-* Multi-environment deployment standardization
+- Source validation, compilation, and automated testing
+- Container image creation
+- Artifact versioning and traceability
+- Publishing immutable build outputs to an artifact registry
+- Quality and security checks appropriate to the repository and pipeline
 
----
-
-## Secrets and Configuration Management
-
-Provides secure management of application credentials and sensitive configuration.
-
-Key capabilities:
-
-* Centralized secret storage
-* Dynamic secret injection
-* Key rotation and lifecycle management
-* Secure runtime configuration distribution
+CI produces artifacts; it does not become the deployment authority for runtime environments.
 
 ---
 
-## Observability and Reliability
+## 3. Deployment and Environment Governance
 
-Provides system monitoring, tracing, and operational insight capabilities.
+CSNP separates application source from deployment desired state.
 
-Key capabilities:
+Deployment responsibilities include:
 
-* Centralized logging
-* Distributed tracing
-* Service health monitoring
-* Incident visibility and alerting
+- Workload-specific desired-state ownership in GitOps repositories
+- Kubernetes reconciliation through ArgoCD
+- Git-managed declarative Docker Compose deployment
+- Explicit promotion between lifecycle environments
+- Traceability of the desired artifact and configuration selected for each environment
+
+Kubernetes uses pull-based GitOps. Docker Compose uses Git-managed configuration applied by a script or operator. These are related delivery models, not identical mechanisms.
 
 ---
 
-## Service Onboarding and Developer Experience
+## 4. Infrastructure and Configuration Management
 
-Provides templates and standards enabling consistent service development and deployment.
+Infrastructure automation provides repeatable provisioning and configuration of the resources that host platform and application services.
 
-Key capabilities:
+Secrets and sensitive configuration are managed through controlled platform services and deployment-specific access policies.
 
-* Service template standards
-* Deployment contract enforcement
-* Development workflow standardization
-* Platform guardrails and policy automation
+The architecture supports scoped access, lifecycle management, and auditability. Exact credential issuance, rotation, and injection mechanisms depend on the selected component and deployment profile; this overview does not claim that every credential is dynamically issued or automatically rotated.
+
+---
+
+## 5. Observability and Reliability
+
+CSNP defines common observability expectations so that services can be operated and investigated consistently across technology stacks.
+
+Capability areas include:
+
+- Structured application logging
+- Distributed tracing and request/business correlation
+- Metrics collection and service-level visibility
+- Readiness and liveness behavior
+- Alerting and operational investigation
+- Sensitive-data redaction in telemetry
+
+The platform standard describes the intended cross-service contract. The actual telemetry sources and runtime coverage can differ by service and deployment.
+
+---
+
+## 6. Developer Experience and Service Onboarding
+
+Developer experience capabilities aim to make compliant service delivery repeatable without hiding ownership or runtime boundaries.
+
+Capability areas include:
+
+- Repository and service conventions
+- Reusable CI/CD patterns
+- Architecture and integration contracts
+- Deployment templates and workload-specific desired state
+- Developer portal and self-service workflow direction
+- Guardrails for identity, secrets, observability, and release governance
+
+The level of automation may vary by service and maturity. A documented standard or template does not by itself establish that onboarding is fully self-service.
+
+---
+
+## Capability and Maturity Distinction
+
+CSNP distinguishes among:
+
+- **Defined:** An architecture or governance contract exists.
+- **Implemented:** A corresponding capability exists in source code or a platform component.
+- **Validated:** The capability has been exercised against a defined target and evidence is available.
+- **Production-ready:** Operational, security, reliability, and ownership requirements have been assessed and accepted.
+
+This document describes capability areas. It does not assign a universal maturity level to every capability or service.

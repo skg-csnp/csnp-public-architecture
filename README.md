@@ -1,113 +1,67 @@
 # CSNP — Core Services Network Platform
 
-CSNP (Core Services Network Platform) is an enterprise platform engineering and distributed architecture laboratory focused on building governance-driven Internal Developer Platforms (IDP), Zero Trust security architectures, and cloud-native distributed runtime systems.
+CSNP (Core Services Network Platform) is an evolving platform architecture and engineering project focused on domain-oriented distributed systems, platform governance, identity boundaries, and repeatable application delivery.
 
-This repository provides an executive architecture overview of the CSNP platform, including platform capabilities, developer experience workflows, security models, and key architecture decisions.
+This repository provides a **sanitized, public-facing overview** of the CSNP architecture. It explains the major architecture layers, capability areas, security boundaries, selected design decisions, and the developer delivery journey.
 
----
-
-## 🎯 Platform Vision
-
-CSNP explores how modern enterprise platforms can balance governance, developer autonomy, and system reliability while enabling scalable distributed application development.
-
-The platform focuses on:
-
-- Governance-first platform engineering
-- Internal Developer Platform (IDP) enablement
-- Zero Trust security architecture
-- GitOps-driven operational control
-- Domain-driven fintech and distributed system modeling
-- Cloud-native runtime platform design
-- Developer onboarding and service standardization
+The documentation describes architectural direction and selected design patterns. It does **not** certify that every capability is implemented, enabled in every environment, production-ready, or independently validated.
 
 ---
 
-## 🧠 Core Design Principles
+## Platform Scope
 
-CSNP is built around several fundamental architectural principles:
+CSNP brings together several related areas:
 
-- Governance enables safe developer autonomy
-- Identity and trust boundaries define system reliability
-- Domain integrity must be preserved across distributed workflows
-- Infrastructure and platform automation reduce operational risk
-- Enterprise platforms must evolve predictably over time
+- **Fintech:** Wallet, Payment, Ledger, Payout, and Trading capabilities.
+- **Trade Finance:** Offer scheduling, invoice financing, factoring, letters of credit / trust receipts, fund requests, and customer limits.
+- **Compliance:** KYC, AML, and risk-observation workflows.
+- **Platform services:** Shared capabilities such as notification and platform integration services.
+- **Presentation:** Web, administration, and mobile application experiences.
+- **Platform engineering:** Identity, CI/CD, deployment governance, infrastructure automation, secrets management, and observability.
 
----
-
-## 📖 Architecture Documentation
-
-This repository provides an executive-level overview of the CSNP platform architecture through the following documents:
-
-### 🏗 CSNP Architecture Overview
-
-High-level architecture layers, system design principles, and platform structure.
-
-➡️ [CSNP Architecture Overview](CSNP-Architecture-Overview.md)
+Social is treated as a future product scope. Its presence in the broader architecture does not imply product approval or production readiness.
 
 ---
 
-### ⚙️ CSNP Capability Model
+## Core Design Principles
 
-Defines Internal Developer Platform services, governance capabilities, and platform service abstractions.
-
-➡️ [CSNP Platform Capabilities](CSNP-Platform-Capabilities.md)
-
----
-
-### 👨‍💻 CSNP Developer Journey
-
-Describes how developers onboard services, deploy applications, and operate workloads using platform guardrails.
-
-➡️ [CSNP Developer Journey](CSNP-Developer-Journey.md)
+- Domain ownership and explicit service boundaries
+- Single responsibility for each repository and service
+- Clear separation between application source and deployment desired state
+- Identity-based trust and least-privilege access
+- Service-owned data and controlled cross-domain integration
+- Immutable build artifacts and auditable environment promotion
+- Runtime-specific deployment adapters rather than assuming one deployment mechanism fits every target
 
 ---
 
-### 🔐 CSNP Security and Trust Model
+## Architecture Documentation
 
-Explains Zero Trust architecture, identity governance, and secrets management design.
-
-➡️ [CSNP Security and Trust Model](CSNP-Security-Trust-Model.md)
-
----
-
-### 📐 CSNP Architecture Decisions
-
-Summarizes major architectural technology selections and design decisions.
-
-➡️ [CSNP Architecture Decisions](CSNP-Architecture-Decisions.md)
+| Document | Purpose |
+|---|---|
+| [Architecture Overview](CSNP-Architecture-Overview.md) | Major architecture layers, domains, clients, and runtime models |
+| [Architecture Decisions](CSNP-Architecture-Decisions.md) | Selected accepted design decisions and their boundaries |
+| [Platform Capabilities](CSNP-Platform-Capabilities.md) | Platform capability areas and their intended responsibilities |
+| [Security and Trust Model](CSNP-Security-Trust-Model.md) | Identity authority, trust boundaries, and security principles |
+| [Developer Journey](CSNP-Developer-Journey.md) | From service ownership and CI through deployment and operations |
 
 ---
 
-## 🌐 Platform Scope
+## How to Read This Repository
 
-CSNP architecture spans multiple operational and technical layers, including:
+This is an executive- and developer-level architecture overview, not an operational manual or a complete internal specification.
 
-- Infrastructure automation and hybrid platform environments
-- Platform control plane and developer governance systems
-- Cloud-native runtime and distributed microservices platforms
-- Fintech transaction modeling and distributed workflow orchestration
+Keep these distinctions in mind:
 
----
+- **Architecture direction** describes the intended boundaries and patterns.
+- **Implementation** means a capability exists in source code or a selected component.
+- **Runtime validation** means a specific deployment has been exercised and verified.
+- **Production readiness** requires separate evidence, operational controls, and approval.
 
-## 💡 Repository Purpose
+A design description alone is not proof of implementation, deployment, or production readiness.
 
-This repository is intended to:
-
-- Showcase CSNP architecture design
-- Demonstrate platform engineering and distributed system governance patterns
-- Provide an executive-level overview of the CSNP platform ecosystem
-
-Operational runbooks, provisioning automation, and infrastructure implementation details are intentionally excluded.
+Operational runbooks, provisioning details, internal endpoints, credentials, private network topology, and environment-specific configuration are intentionally excluded.
 
 ---
 
-CSNP represents an ongoing effort to master enterprise platform engineering through practical system design, automation, and governance modeling.
-
----
-
-## 📫 Author
-
-Toan Nguyen  
-Platform Engineering & Distributed Systems Architecture  
-
-GitHub: https://github.com/zngtfy
+CSNP is an evolving engineering effort. This public repository is maintained as a high-level architecture reference and may be refined as the platform architecture evolves.
