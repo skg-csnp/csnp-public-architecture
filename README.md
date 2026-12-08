@@ -47,6 +47,14 @@ Social is treated as a future product scope. Its presence in the broader archite
 
 ---
 
+## Technical Talks
+
+| Talk | Description |
+|---|---|
+| [From Traditional Deployment to Kubernetes & GitOps](talks/kubernetes-and-gitops/README.md) | A practical talk on why Kubernetes exists, how it works, and how GitOps with Argo CD fits into a CSNP case study |
+
+---
+
 ## How to Read This Repository
 
 This is an executive- and developer-level architecture overview, not an operational manual or a complete internal specification.
