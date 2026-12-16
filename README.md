@@ -47,6 +47,12 @@ Social is treated as a future product scope. Its presence in the broader archite
 
 ---
 
+## Shared AI Engineering Framework
+
+This repository also owns the reusable [Shared AI Engineering Framework](ai-engineering/README.md), which defines common AI agent roles, Work Item lifecycle, guardrails, and engineering documentation standards for project adapters.
+
+---
+
 ## Technical Talks
 
 | Talk | Description |
