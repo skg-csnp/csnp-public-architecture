@@ -47,6 +47,12 @@ Social is treated as a future product scope. Its presence in the broader archite
 
 ---
 
+## Shared AI Engineering Framework
+
+This repository owns the reusable [Shared AI Engineering Framework](ai-engineering/README.md), including common GPT1–GPT6 roles, Work Item workflow, guardrails, and documentation standards for project adapters.
+
+---
+
 ## Technical Talks
 
 | Talk | Description |
