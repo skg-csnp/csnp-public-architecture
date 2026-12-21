@@ -60,6 +60,8 @@ Use the lightest appropriate record. Small contained work may be fully represent
 
 ## 4. Implementation and task execution
 
+The shared command forms select the same work modes in every project: `gpt1 do <ID>` and its exact alias `gpt do <ID>` assign GPT1 to initial implementation; `gpt1 fix <ID>` assigns GPT1 to correction/continuation of the existing delivery on its current branch/PR; and `gpt2 review <ID>` assigns GPT2 to independent, read-only review. These shared meanings do not grant project-specific permissions. The owning adapter supplies the canonical Work Item store, authorization, branch/PR continuation rules, and delivery procedures. If a required local correction or continuation procedure is not established, GPT1 must report the gap and stop the dependent write action rather than inventing a process or borrowing another project's rules.
+
 When the Owner requests implementation of a registered Work Item:
 
 1. Read this framework's [Agent Model](./AGENT-MODEL.md) and [Shared Guardrails](./SHARED-GUARDRAILS.md).
@@ -75,7 +77,7 @@ When the Owner requests implementation of a registered Work Item:
 11. Create one pull request per affected repository that actually contains changes only when the Owner explicitly authorizes PR creation and the applicable project governance and Work Item approval gates permit it. PR creation is a remote publication/write operation; implementation or push authorization alone does not automatically authorize PR creation. Do not create empty PRs. Link the canonical tracking record without automatically closing it.
 12. Record exact changed paths, commits, PRs, test commands/results, CI evidence, runtime validation, limitations, and unverified checks.
 
-The exact command syntax, branch naming, commit format, target base branch, and approval gates belong to each project adapter and its local governance. Shared command semantics do not establish project-specific permission by themselves.
+The four shared command forms and their role/work-mode semantics are defined canonically in the [Agent Model](./AGENT-MODEL.md) and must be recognized by every project adapter. Each adapter and its local governance define Work Item resolution, branch naming, commit format, target base branch, approval gates, correction/continuation mechanics, and project-specific permissions. Shared command semantics do not establish project-specific permission by themselves.
 
 ## 5. Independent review
 
@@ -116,17 +118,7 @@ For documentation-only changes:
 - Avoid duplicate full copies of shared prompts or standards. Use a single canonical shared source and concise local adapters.
 - Keep project-specific and private content in its owning project.
 
-For a specifically requested one-file Node.js repair workflow, a project may opt into **AUDIT → MJS → ZIP**:
-1. Inspect the real repository source and identify exact target files and expected content.
-2. Create one self-contained `.mjs` script runnable with Node.js from the repository root.
-3. Support `--check` (preview) and `--apply` (execute).
-4. Validate all expected source files before writing anything. If a mismatch is found, abort without modifying files.
-5. Change only the authorized scope and preserve architecture, behavior, security, and API/database contracts.
-6. Do not require dependency installation or helper files unless explicitly authorized.
-7. Package exactly the approved script file in the ZIP and verify the archive contents before handoff.
-8. The Owner runs the script and performs repository build/tests unless the assignment explicitly includes those steps.
-
-This script workflow is optional and applies only when the requester asks for that delivery form. It does not replace the normal repository implementation workflow.
+For a specifically requested one-file Node.js repair workflow, use the canonical standalone [MJS-FIX-WORKFLOW.md](./prompts/MJS-FIX-WORKFLOW.md). Do not duplicate that procedure here.
 
 ## 8. Handoff and closeout
 

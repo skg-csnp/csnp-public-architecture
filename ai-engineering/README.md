@@ -9,7 +9,7 @@ This directory is the canonical source for reusable AI-assisted engineering prac
 | [Agent Model](./AGENT-MODEL.md) | GPT1–GPT6 responsibilities, authority boundaries, collaboration, and specialist invocation |
 | [Work Item Workflow](./WORK-ITEM-WORKFLOW.md) | Drafting, acceptance, execution, independent review, verification, and handoff |
 | [Shared Guardrails](./SHARED-GUARDRAILS.md) | Change and reuse discipline, authorization boundaries, evidence, and handoff; references the standalone Task Focus prompt |
-| [Documentation Standard](./DOCUMENTATION-STANDARD.md) | Documentation and learning practices, a reusable mentor prompt, plus conditional C#/.NET coding guidance |
+| [Documentation Standard](./DOCUMENTATION-STANDARD.md) | Documentation and learning practices, including reusable learning guidance and a mentor prompt |
 
 ## Supplemental standalone prompts
 
