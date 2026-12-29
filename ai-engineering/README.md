@@ -17,6 +17,7 @@ It is the canonical source for behavior that is genuinely common across projects
 | [Code Change Guardrails](./prompts/CODE-CHANGE-GUARDRAILS.md) | Minimal, evidence-led code-change behavior |
 | [MJS Fix Workflow](./prompts/MJS-FIX-WORKFLOW.md) | The standalone AUDIT → MJS → ZIP workflow |
 | [Task Focus & Scope Control](./prompts/TASK-FOCUS-AND-SCOPE-CONTROL.md) | Understand intent and remain within the assigned scope |
+| [Technical Interview Coach](./interview/README.md) | Reusable mock-interview method and technology-specific interview prompts |
 
 ## Project adapter boundary
 
@@ -29,5 +30,6 @@ A shared command name never grants permissions that the project adapter does not
 - Start a project conversation with that project's Handoff entry point.
 - Execute, correct, or independently review an existing Work Item through that project's DoTask entry point and one of the shared command forms in [Agent Model](./AGENT-MODEL.md).
 - Load standalone prompts only when they apply to the assigned work; do not mechanically apply every prompt to every task.
+- For a technical mock interview, load [Technical Interview Coach](./interview/README.md) and combine the common interview-method prompt with one relevant technology-specific prompt.
 
 This framework is reusable guidance, not evidence that any adopting project has implemented or validated its adapter.
