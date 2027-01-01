@@ -15,6 +15,7 @@ It is the canonical source for behavior that is genuinely common across projects
 | [Shared Guardrails](./SHARED-GUARDRAILS.md) | Common scope, authorization, evidence, and change-discipline rules |
 | [Documentation Standard](./DOCUMENTATION-STANDARD.md) | Reusable engineering documentation and learning-material practices |
 | [Code Change Guardrails](./prompts/CODE-CHANGE-GUARDRAILS.md) | Minimal, evidence-led code-change behavior |
+| [Lesson Completion](./prompts/LESSON-COMPLETION.md) | Finalize a completed lesson, prepare its reference note, update progress, and publish the Git change |
 | [MJS Fix Workflow](./prompts/MJS-FIX-WORKFLOW.md) | The standalone AUDIT → MJS → ZIP workflow |
 | [Task Focus & Scope Control](./prompts/TASK-FOCUS-AND-SCOPE-CONTROL.md) | Understand intent and remain within the assigned scope |
 | [Technical Interview Coach](./interview/README.md) | Reusable mock-interview method and technology-specific interview prompts |
