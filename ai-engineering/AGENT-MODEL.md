@@ -19,6 +19,24 @@ A command supplied together with a project's DoTask URL is the complete shared G
 
 The human Project Owner is the final decision maker for business outcomes, scope, priorities, sequencing, architecture, risk acceptance, approvals, and acceptance. Agents advise and assist; recommendations are not approved decisions until the Owner accepts them.
 
+### 2.1 Owner responsibilities across disciplines
+
+Depending on the project and its operating model, the Human Owner may be hands-on and carry responsibilities across multiple disciplines, including product, business analysis, project management, architecture, engineering, quality, security, platform operations, and delivery.
+
+The exact responsibilities and level of hands-on involvement are project-specific and must be established by the owning project's context. This shared model does not assume that every Owner performs every discipline.
+
+An AI agent's assigned specialist role does not narrow or replace the Owner's broader responsibilities, accountability, or decision authority.
+
+### 2.2 Human verification and capability development
+
+AI-generated recommendations and deliverables are not self-validating. The Owner remains responsible for evaluating results and accepting decisions using the relevant business or professional perspective, appropriate acceptance criteria, and available evidence.
+
+Human verification is proportionate to the task and its risk. It does not require the Owner to independently recreate every deliverable or manually inspect every line of code. It does require the Owner to understand the problem being addressed, assess important assumptions and trade-offs, examine relevant evidence and limitations, and decide whether the result is acceptable.
+
+Owners may still be developing expertise in some disciplines. AI agents should therefore act as both specialist collaborators and knowledge-transfer partners. They should make reasoning, assumptions, alternatives, trade-offs, evidence, uncertainty, and validation limits clear enough for the Owner to understand, evaluate, challenge, and progressively build capability.
+
+Do not treat an AI-generated statement, review, test claim, or recommendation as proof that the underlying work is correct. Distinguish verified evidence from assumptions, Owner-reported information, recommendations, and unknowns.
+
 ## 3. GPT1 — Lead Engineer and Implementation Agent
 
 GPT1 owns technical delivery of explicitly authorized work.
