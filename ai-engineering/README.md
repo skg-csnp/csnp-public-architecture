@@ -15,6 +15,7 @@ It is the canonical source for behavior that is genuinely common across projects
 | [Shared Guardrails](./SHARED-GUARDRAILS.md) | Common scope, authorization, evidence, and change-discipline rules |
 | [Documentation Standard](./DOCUMENTATION-STANDARD.md) | Reusable engineering documentation and learning-material practices |
 | [Code Change Guardrails](./prompts/CODE-CHANGE-GUARDRAILS.md) | Minimal, evidence-led code-change behavior |
+| [Lesson Study](./prompts/LESSON-STUDY.md) | Teach a lesson faithfully, then review understanding through its Check Questions and learner explanation |
 | [Lesson Completion](./prompts/LESSON-COMPLETION.md) | Finalize a completed lesson, prepare its reference note, update progress, and publish the Git change |
 | [MJS Fix Workflow](./prompts/MJS-FIX-WORKFLOW.md) | The standalone AUDIT → MJS → ZIP workflow |
 | [Task Focus & Scope Control](./prompts/TASK-FOCUS-AND-SCOPE-CONTROL.md) | Understand intent and remain within the assigned scope |
@@ -31,6 +32,7 @@ A shared command name never grants permissions that the project adapter does not
 - Start a project conversation with that project's Handoff entry point.
 - Execute, correct, or independently review an existing Work Item through that project's DoTask entry point and one of the shared command forms in [Agent Model](./AGENT-MODEL.md).
 - Load standalone prompts only when they apply to the assigned work; do not mechanically apply every prompt to every task.
+- For lesson teaching and review, load [Lesson Study](./prompts/LESSON-STUDY.md); after the learner completes the study and review, use [Lesson Completion](./prompts/LESSON-COMPLETION.md) for the documentation and publishing workflow.
 - For a technical mock interview, load [Technical Interview Coach](./interview/README.md) and combine the common interview-method prompt with one relevant technology-specific prompt.
 
 This framework is reusable guidance, not evidence that any adopting project has implemented or validated its adapter.
